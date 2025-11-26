@@ -1,6 +1,6 @@
-# Google 5-Day Agentic AI Intensive — Wiki
+# Google 5-Day Agentic AI Intensive â€” Wiki
 
-## ?? Quick Links
+## Quick Links
 - [[Day 1 Agent Basics]]
 - [[Day 2 Multi Agent Systems]]
 - [[Day 3 Tool Design]]
